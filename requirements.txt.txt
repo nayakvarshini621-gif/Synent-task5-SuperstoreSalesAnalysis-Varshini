@@ -1,0 +1,8 @@
+REQUIREMENTS 
+
+Pandas
+NumPy
+Matplotlib
+Seaborn
+GoogleCollab 
+Kaggle-Datset
